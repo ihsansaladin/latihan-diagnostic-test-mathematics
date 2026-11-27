@@ -436,7 +436,7 @@
       <div class="max-w-[420px] w-full relative z-10 transition-all">
         
         <!-- Preface Branding Header (Integrated Horizontal Logo + Title Lockup) -->
-        <div class="pb-5 mb-6 relative animate-fade-up" style="animation-delay: 80ms;">
+        <div class="pb-4 mb-4 sm:pb-5 sm:mb-6 relative animate-fade-up" style="animation-delay: 80ms;">
           <div class="flex items-center justify-center gap-3.5 sm:gap-4">
             <div class="w-12 h-12 sm:w-14 sm:h-14 flex items-center justify-center shrink-0 transition-transform duration-500 ease-out hover:scale-105">
               <img 
@@ -468,7 +468,7 @@
         </div>
 
         <!-- Preface Form (Clean, Natural & Symmetrical) -->
-        <form id="prefaceForm" onsubmit="handleStartPreface(event)" class="space-y-4">
+        <form id="prefaceForm" onsubmit="handleStartPreface(event)" class="space-y-3.5 sm:space-y-4">
           
           <!-- Input Nama Siswa -->
           <div class="animate-fade-up" style="animation-delay: 220ms;">
@@ -515,48 +515,48 @@
               id="inputStudentClass" 
               required 
               placeholder="Contoh: 12 KURMER R1" 
-              class="w-full bg-transparent border-0 border-b-2 border-slate-200/90 focus:border-cyan-600 text-slate-900 text-base sm:text-sm px-1 py-2.5 focus:outline-none transition-all duration-300 font-semibold placeholder:text-slate-400 placeholder:font-normal"
+              class="w-full bg-transparent border-0 border-b-2 border-slate-200/90 focus:border-cyan-600 text-slate-900 text-base sm:text-sm px-1 py-2 focus:outline-none transition-all duration-300 font-semibold placeholder:text-slate-400 placeholder:font-normal"
             >
 
-            <!-- 4 Opsi Cepat Kelas (2x2 Simetris di HP, Sebaris di Desktop) -->
-            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-between gap-y-2.5 gap-x-4 mt-3 pt-1">
+            <!-- 4 Opsi Cepat Kelas (Padat 1 Baris 4 Kolom Simetris di HP & Desktop Tanpa Ruang Kosong) -->
+            <div class="grid grid-cols-4 items-center divide-x divide-slate-200/80 mt-2 pt-0.5">
               <button 
                 type="button" 
                 onclick="setQuickClass('12 KURMER R1', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-blue-700 hover:text-blue-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit"
-                style="--tab-gradient: linear-gradient(90deg, #2563EB, #06B6D4);"
+                class="class-pill dynamic-tab w-full justify-center text-[9.5px] sm:text-[11px] tracking-tight font-extrabold text-blue-700 hover:text-blue-900 transition-all duration-300 flex items-center gap-1 cursor-pointer whitespace-nowrap px-0.5"
+                style="--tab-gradient: linear-gradient(90deg, #2563EB, #06B6D4); padding-bottom: 0.4rem;"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                <span class="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-blue-600 shrink-0"></span>
                 <span>12 KURMER R1</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('12 KURMER R2', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-cyan-700 hover:text-cyan-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit justify-self-end sm:justify-self-auto"
-                style="--tab-gradient: linear-gradient(90deg, #0891B2, #10B981);"
+                class="class-pill dynamic-tab w-full justify-center text-[9.5px] sm:text-[11px] tracking-tight font-extrabold text-cyan-700 hover:text-cyan-900 transition-all duration-300 flex items-center gap-1 cursor-pointer whitespace-nowrap px-0.5"
+                style="--tab-gradient: linear-gradient(90deg, #0891B2, #10B981); padding-bottom: 0.4rem;"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
+                <span class="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
                 <span>12 KURMER R2</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('SIAP SNBT R1', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-emerald-700 hover:text-emerald-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit"
-                style="--tab-gradient: linear-gradient(90deg, #059669, #14B8A6);"
+                class="class-pill dynamic-tab w-full justify-center text-[9.5px] sm:text-[11px] tracking-tight font-extrabold text-emerald-700 hover:text-emerald-900 transition-all duration-300 flex items-center gap-1 cursor-pointer whitespace-nowrap px-0.5"
+                style="--tab-gradient: linear-gradient(90deg, #059669, #14B8A6); padding-bottom: 0.4rem;"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 shrink-0"></span>
+                <span class="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-emerald-600 shrink-0"></span>
                 <span>SIAP SNBT R1</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('SIAP SNBT R2', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-violet-700 hover:text-violet-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit justify-self-end sm:justify-self-auto"
-                style="--tab-gradient: linear-gradient(90deg, #7C3AED, #EC4899);"
+                class="class-pill dynamic-tab w-full justify-center text-[9.5px] sm:text-[11px] tracking-tight font-extrabold text-violet-700 hover:text-violet-900 transition-all duration-300 flex items-center gap-1 cursor-pointer whitespace-nowrap px-0.5"
+                style="--tab-gradient: linear-gradient(90deg, #7C3AED, #EC4899); padding-bottom: 0.4rem;"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-violet-600 shrink-0"></span>
+                <span class="w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full bg-violet-600 shrink-0"></span>
                 <span>SIAP SNBT R2</span>
               </button>
             </div>
@@ -1376,9 +1376,9 @@
           </div>
         </div>
 
-        <div class="flex items-center justify-between gap-3 flex-wrap pt-0.5">
+        <div class="flex items-center justify-between gap-2 flex-wrap pt-0.5">
           <!-- Class Dynamic Underline Tabs -->
-          <div class="flex items-center gap-4 overflow-x-auto no-scrollbar text-[11px]">
+          <div class="flex items-center gap-2.5 sm:gap-4 overflow-x-auto no-scrollbar text-[10px] sm:text-[11px]">
             <button onclick="setProgressClassFilter('all', this)" style="--tab-gradient: linear-gradient(90deg, #0F172A, #254EDB);" class="prog-class-btn dynamic-tab active text-slate-900 font-extrabold shrink-0">Semua Kelas</button>
             <button onclick="setProgressClassFilter('12 KURMER R1', this)" style="--tab-gradient: linear-gradient(90deg, #2563EB, #38BDF8);" class="prog-class-btn dynamic-tab text-slate-500 hover:text-blue-600 font-semibold shrink-0">12 KURMER R1</button>
             <button onclick="setProgressClassFilter('12 KURMER R2', this)" style="--tab-gradient: linear-gradient(90deg, #0891B2, #2DD4BF);" class="prog-class-btn dynamic-tab text-slate-500 hover:text-cyan-600 font-semibold shrink-0">12 KURMER R2</button>
@@ -1386,7 +1386,7 @@
             <button onclick="setProgressClassFilter('SIAP SNBT R2', this)" style="--tab-gradient: linear-gradient(90deg, #7C3AED, #EC4899);" class="prog-class-btn dynamic-tab text-slate-500 hover:text-violet-600 font-semibold shrink-0">SIAP SNBT R2</button>
           </div>
 
-          <button onclick="exportProgressToCSV()" class="pb-1.5 font-extrabold text-[11px] bg-gradient-to-r from-brand-600 to-emerald-600 bg-clip-text text-transparent hover:scale-105 transition-transform flex items-center gap-1 shrink-0 cursor-pointer">
+          <button onclick="exportProgressToCSV()" class="pb-1.5 font-extrabold text-[10px] sm:text-[11px] bg-gradient-to-r from-brand-600 to-emerald-600 bg-clip-text text-transparent hover:scale-105 transition-transform flex items-center gap-1 shrink-0 cursor-pointer">
             <span>📥 Unduh CSV</span>
           </button>
         </div>
