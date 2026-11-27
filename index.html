@@ -518,45 +518,45 @@
               class="w-full bg-transparent border-0 border-b-2 border-slate-200/90 focus:border-cyan-600 text-slate-900 text-base sm:text-sm px-1 py-2.5 focus:outline-none transition-all duration-300 font-semibold placeholder:text-slate-400 placeholder:font-normal"
             >
 
-            <!-- 4 Opsi Cepat Kelas (Boxless Natural Stream Links) -->
-            <div class="flex flex-wrap items-center justify-between gap-y-2 gap-x-3 mt-3 pt-1">
+            <!-- 4 Opsi Cepat Kelas (2x2 Simetris di HP, Sebaris di Desktop) -->
+            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-between gap-y-2.5 gap-x-4 mt-3 pt-1">
               <button 
                 type="button" 
                 onclick="setQuickClass('12 KURMER R1', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-blue-700 hover:text-blue-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+                class="class-pill dynamic-tab text-xs font-extrabold text-blue-700 hover:text-blue-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit"
                 style="--tab-gradient: linear-gradient(90deg, #2563EB, #06B6D4);"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
                 <span>12 KURMER R1</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('12 KURMER R2', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-cyan-700 hover:text-cyan-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+                class="class-pill dynamic-tab text-xs font-extrabold text-cyan-700 hover:text-cyan-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit justify-self-end sm:justify-self-auto"
                 style="--tab-gradient: linear-gradient(90deg, #0891B2, #10B981);"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
                 <span>12 KURMER R2</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('SIAP SNBT R1', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-emerald-700 hover:text-emerald-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+                class="class-pill dynamic-tab text-xs font-extrabold text-emerald-700 hover:text-emerald-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit"
                 style="--tab-gradient: linear-gradient(90deg, #059669, #14B8A6);"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 shrink-0"></span>
                 <span>SIAP SNBT R1</span>
               </button>
 
               <button 
                 type="button" 
                 onclick="setQuickClass('SIAP SNBT R2', this)" 
-                class="class-pill dynamic-tab text-xs font-extrabold text-violet-700 hover:text-violet-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+                class="class-pill dynamic-tab text-xs font-extrabold text-violet-700 hover:text-violet-900 transition-all duration-300 flex items-center gap-1.5 cursor-pointer w-fit justify-self-end sm:justify-self-auto"
                 style="--tab-gradient: linear-gradient(90deg, #7C3AED, #EC4899);"
               >
-                <span class="w-1.5 h-1.5 rounded-full bg-violet-600"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-violet-600 shrink-0"></span>
                 <span>SIAP SNBT R2</span>
               </button>
             </div>
@@ -595,12 +595,12 @@
       <div class="fixed top-1/3 -right-40 w-96 h-96 bg-gradient-to-bl from-indigo-200/20 via-emerald-100/15 to-transparent rounded-full blur-3xl pointer-events-none animate-aurora" style="animation-delay: -6s;"></div>
 
       <!-- TOP NAVIGATION BAR (PERMANENTLY FIXED & NEVER SCROLLS) -->
-      <header class="shrink-0 relative bg-white/95 backdrop-blur-md px-4 sm:px-6 lg:px-8 pb-2.5 sm:pb-3 safe-top z-30">
-        <div class="max-w-7xl mx-auto w-full grid grid-cols-2 sm:grid-cols-3 items-center gap-y-2 gap-x-3">
+      <header class="shrink-0 relative bg-white/95 backdrop-blur-md px-3.5 sm:px-6 lg:px-8 pb-2 sm:pb-3 safe-top z-30">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-[auto_1fr] sm:grid-cols-3 items-center gap-y-2 gap-x-2.5 sm:gap-x-3">
           
           <!-- Left: Brand Logo & Title -->
-          <div class="flex items-center gap-2.5 sm:gap-3 group justify-self-start">
-            <div class="w-9 h-9 sm:w-10 sm:h-10 bg-transparent flex items-center justify-center shrink-0 transition-transform duration-500 ease-out group-hover:scale-105">
+          <div class="flex items-center gap-2 sm:gap-3 group justify-self-start">
+            <div class="w-8 h-8 sm:w-10 sm:h-10 bg-transparent flex items-center justify-center shrink-0 transition-transform duration-500 ease-out group-hover:scale-105">
               <img 
                 src="https://images4.imgbox.com/78/26/HNQgwysk_o.jpg" 
                 onerror="if(!this.dataset.step){this.dataset.step='1';this.src='https://images4.imgbox.com/78/26/HNQgwysk_o.png';}else if(this.dataset.step==='1'){this.dataset.step='2';this.src='https://images4.imgbox.com/78/26/HNQgwysk_b.jpg';}else if(this.dataset.step==='2'){this.dataset.step='3';this.src='https://thumbs4.imgbox.com/78/26/HNQgwysk_t.jpg';}"
@@ -609,10 +609,10 @@
               >
             </div>
             <div class="leading-none">
-              <h1 class="text-sm sm:text-base font-black tracking-tight text-slate-950">
+              <h1 class="text-[13px] sm:text-base font-black tracking-tight text-slate-950">
                 DIAGNOSTIC <span class="bg-gradient-to-r from-brand-600 via-cyan-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-flow">TEST</span>
               </h1>
-              <span class="text-[9px] sm:text-[10px] font-extrabold bg-gradient-to-r from-indigo-600 to-cyan-700 bg-clip-text text-transparent uppercase tracking-widest mt-0.5 block">
+              <span class="text-[8.5px] sm:text-[10px] font-extrabold bg-gradient-to-r from-indigo-600 to-cyan-700 bg-clip-text text-transparent uppercase tracking-widest mt-0.5 block">
                 Mathematics
               </span>
             </div>
@@ -620,7 +620,7 @@
 
           <!-- Center: Natural Dynamic Colorful PROGRESS Link -->
           <div class="col-span-2 sm:col-span-1 order-3 sm:order-2 flex items-center justify-center border-t sm:border-t-0 sm:border-x border-slate-200/80 pt-1.5 sm:pt-0 sm:py-1">
-            <button onclick="openProgressTrackerModal()" class="group relative text-xs sm:text-[13px] font-black tracking-[0.14em] bg-gradient-to-r from-brand-700 via-indigo-700 to-emerald-700 bg-clip-text text-transparent hover:scale-105 hover:brightness-110 transition-all duration-300 cursor-pointer py-0.5 px-4">
+            <button onclick="openProgressTrackerModal()" class="group relative text-[11px] sm:text-[13px] font-black tracking-[0.16em] bg-gradient-to-r from-brand-700 via-indigo-700 to-emerald-700 bg-clip-text text-transparent hover:scale-105 hover:brightness-110 transition-all duration-300 cursor-pointer py-0.5 px-4">
               PROGRESS
             </button>
           </div>
@@ -628,9 +628,9 @@
           <!-- Right: Student Identity & Natural Colorful Exit Action -->
           <div class="order-2 sm:order-3 flex items-center justify-end text-right min-w-0 justify-self-end">
             <div class="leading-tight min-w-0">
-              <span id="topbarStudentName" class="text-[11px] sm:text-xs font-black text-slate-950 uppercase tracking-tight block truncate max-w-[155px] xs:max-w-[190px] sm:max-w-[240px]">Peserta Ujian</span>
+              <span id="topbarStudentName" class="text-[11px] sm:text-xs font-black text-slate-950 uppercase tracking-tight block truncate max-w-[175px] xs:max-w-[210px] sm:max-w-[240px]">Peserta Ujian</span>
               <div class="flex items-center justify-end gap-1.5 mt-0.5 text-[10px] sm:text-[11px]">
-                <span id="topbarStudentClass" class="font-extrabold bg-gradient-to-r from-brand-700 to-cyan-700 bg-clip-text text-transparent uppercase truncate max-w-[110px] sm:max-w-none">12 KURMER R1</span>
+                <span id="topbarStudentClass" class="font-extrabold bg-gradient-to-r from-brand-700 to-cyan-700 bg-clip-text text-transparent uppercase truncate max-w-[120px] sm:max-w-none">12 KURMER R1</span>
                 <span class="text-slate-300">•</span>
                 <button onclick="switchStudentProfile()" class="font-extrabold text-rose-600 hover:text-rose-700 hover:underline transition-all duration-300 cursor-pointer shrink-0">
                   Exit
@@ -646,66 +646,66 @@
 
       <!-- MAIN CONTENT: MODULE CATALOG (SCROLLS INDEPENDENTLY BELOW FIXED HEADER) -->
       <main id="dashboardMainScroll" class="relative z-10 flex-1 overflow-y-auto w-full safe-bottom">
-        <div class="max-w-7xl mx-auto w-full px-4 py-5 sm:px-6 sm:py-6 lg:px-8 lg:py-7 min-h-full flex flex-col justify-between">
-        <div class="space-y-6">
+        <div class="max-w-7xl mx-auto w-full px-3.5 py-4 sm:px-6 sm:py-6 lg:px-8 lg:py-7 min-h-full flex flex-col justify-between">
+        <div class="space-y-5 sm:space-y-6">
           
-          <!-- 4 KPI Summary Metrics (Boxless Natural Strip with Subtle Dividers & Bottom Accent Lines) -->
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:divide-x lg:divide-slate-200/75 pb-2">
+          <!-- 4 KPI Summary Metrics (Symmetrical 2x2 on Mobile & 4-Column on Desktop) -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-3 sm:gap-6 lg:divide-x lg:divide-slate-200/75 pb-1 sm:pb-2">
             <!-- Metric 1: Modul Selesai -->
-            <div class="animate-fade-up group relative px-2 py-2.5 flex items-center justify-between gap-3 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 80ms;">
+            <div class="animate-fade-up group relative px-1.5 sm:px-2 py-2 sm:py-2.5 flex items-center justify-between gap-2.5 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 80ms;">
               <div class="min-w-0">
-                <span class="text-[10px] font-black text-indigo-600 uppercase tracking-wider block truncate">MODUL SELESAI</span>
-                <span id="dashStatDone" class="text-xl sm:text-2xl font-black text-slate-950 mt-1 block tracking-tight">0 / 15</span>
+                <span class="text-[9.5px] sm:text-[10px] font-black text-indigo-600 uppercase tracking-wider block truncate">MODUL SELESAI</span>
+                <span id="dashStatDone" class="text-lg sm:text-2xl font-black text-slate-950 mt-0.5 sm:mt-1 block tracking-tight">0 / 15</span>
               </div>
-              <svg class="w-6 h-6 shrink-0 icon-float transition-transform duration-500 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 icon-float transition-transform duration-500 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
                 <rect x="4" y="4" width="12" height="12" rx="2.5" class="text-emerald-600" stroke="currentColor"></rect>
                 <path d="M8 20h10a2 2 0 002-2V8" class="text-brand-600" stroke="currentColor" stroke-linecap="round"></path>
               </svg>
-              <div class="absolute bottom-0 left-2 right-2 h-[2.5px] rounded-full bg-gradient-to-r from-indigo-600 via-cyan-500 to-transparent"></div>
+              <div class="absolute bottom-0 left-1.5 sm:left-2 right-1.5 sm:right-2 h-[2.5px] rounded-full bg-gradient-to-r from-indigo-600 via-cyan-500 to-transparent"></div>
             </div>
 
             <!-- Metric 2: Lulus KKM -->
-            <div class="animate-fade-up group relative px-2 lg:pl-6 py-2.5 flex items-center justify-between gap-3 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 160ms;">
+            <div class="animate-fade-up group relative px-1.5 sm:px-2 lg:pl-6 py-2 sm:py-2.5 flex items-center justify-between gap-2.5 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 160ms;">
               <div class="min-w-0">
-                <span class="text-[10px] font-black text-emerald-600 uppercase tracking-wider block truncate">LULUS KKM (&ge;80)</span>
-                <span id="dashStatPassed" class="text-xl sm:text-2xl font-black text-emerald-600 mt-1 block tracking-tight">0</span>
+                <span class="text-[9.5px] sm:text-[10px] font-black text-emerald-600 uppercase tracking-wider block truncate">LULUS KKM (&ge;80)</span>
+                <span id="dashStatPassed" class="text-lg sm:text-2xl font-black text-emerald-600 mt-0.5 sm:mt-1 block tracking-tight">0</span>
               </div>
-              <svg class="w-6 h-6 text-emerald-600 shrink-0 transition-transform duration-500 group-hover:-rotate-12 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-600 shrink-0 transition-transform duration-500 group-hover:-rotate-12 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M5 3a1 1 0 00-1 1v17a1 1 0 102 0v-6h11.382a1 1 0 00.894-1.447L16.618 10l1.658-3.553A1 1 0 0017.382 5H6V4a1 1 0 00-1-1z"></path>
               </svg>
-              <div class="absolute bottom-0 left-2 lg:left-6 right-2 h-[2.5px] rounded-full bg-gradient-to-r from-emerald-600 via-teal-500 to-transparent"></div>
+              <div class="absolute bottom-0 left-1.5 sm:left-2 lg:left-6 right-1.5 sm:right-2 h-[2.5px] rounded-full bg-gradient-to-r from-emerald-600 via-teal-500 to-transparent"></div>
             </div>
 
             <!-- Metric 3: Remedial -->
-            <div class="animate-fade-up group relative px-2 lg:pl-6 py-2.5 flex items-center justify-between gap-3 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 240ms;">
+            <div class="animate-fade-up group relative px-1.5 sm:px-2 lg:pl-6 py-2 sm:py-2.5 flex items-center justify-between gap-2.5 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 240ms;">
               <div class="min-w-0">
-                <span class="text-[10px] font-black text-rose-600 uppercase tracking-wider block truncate">REMEDIAL (&lt;80)</span>
-                <span id="dashStatRemedial" class="text-xl sm:text-2xl font-black text-rose-600 mt-1 block tracking-tight">0</span>
+                <span class="text-[9.5px] sm:text-[10px] font-black text-rose-600 uppercase tracking-wider block truncate">REMEDIAL (&lt;80)</span>
+                <span id="dashStatRemedial" class="text-lg sm:text-2xl font-black text-rose-600 mt-0.5 sm:mt-1 block tracking-tight">0</span>
               </div>
-              <svg class="w-6 h-6 text-rose-600 shrink-0 transition-transform duration-700 group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6 text-rose-600 shrink-0 transition-transform duration-700 group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
               </svg>
-              <div class="absolute bottom-0 left-2 lg:left-6 right-2 h-[2.5px] rounded-full bg-gradient-to-r from-rose-600 via-amber-500 to-transparent"></div>
+              <div class="absolute bottom-0 left-1.5 sm:left-2 lg:left-6 right-1.5 sm:right-2 h-[2.5px] rounded-full bg-gradient-to-r from-rose-600 via-amber-500 to-transparent"></div>
             </div>
 
             <!-- Metric 4: Rata-rata Skor -->
-            <div class="animate-fade-up group relative px-2 lg:pl-6 py-2.5 flex items-center justify-between gap-3 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 320ms;">
+            <div class="animate-fade-up group relative px-1.5 sm:px-2 lg:pl-6 py-2 sm:py-2.5 flex items-center justify-between gap-2.5 transition-transform duration-300 hover:-translate-y-0.5" style="animation-delay: 320ms;">
               <div class="min-w-0">
-                <span class="text-[10px] font-black text-brand-600 uppercase tracking-wider block truncate">RATA-RATA SKOR</span>
-                <span id="dashStatAvg" class="text-xl sm:text-2xl font-black text-brand-600 mt-1 block tracking-tight">0</span>
+                <span class="text-[9.5px] sm:text-[10px] font-black text-brand-600 uppercase tracking-wider block truncate">RATA-RATA SKOR</span>
+                <span id="dashStatAvg" class="text-lg sm:text-2xl font-black text-brand-600 mt-0.5 sm:mt-1 block tracking-tight">0</span>
               </div>
-              <svg class="w-6 h-6 text-brand-600 shrink-0 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <svg class="w-5 h-5 sm:w-6 sm:h-6 text-brand-600 shrink-0 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l5-5 4 4 8-9"></path>
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 7h5v5"></path>
               </svg>
-              <div class="absolute bottom-0 left-2 lg:left-6 right-2 h-[2.5px] rounded-full bg-gradient-to-r from-brand-600 via-violet-600 to-transparent"></div>
+              <div class="absolute bottom-0 left-1.5 sm:left-2 lg:left-6 right-1.5 sm:right-2 h-[2.5px] rounded-full bg-gradient-to-r from-brand-600 via-violet-600 to-transparent"></div>
             </div>
           </div>
 
           <!-- Baris Filter Kategori Topik & Status Pengerjaan (Properly Aligned Baselines on Mobile & Desktop) -->
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 lg:gap-4 lg:border-b lg:border-slate-200/90">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2 lg:gap-4 lg:border-b lg:border-slate-200/90">
             <!-- Kiri: Filter Kategori Topik -->
-            <div class="flex items-center gap-4 sm:gap-5 overflow-x-auto no-scrollbar text-xs border-b border-slate-200/90 lg:border-b-0">
+            <div class="flex items-center gap-3.5 sm:gap-5 overflow-x-auto no-scrollbar text-xs border-b border-slate-200/90 lg:border-b-0 -mx-3.5 px-3.5 sm:mx-0 sm:px-0">
               <button onclick="filterByCategory('all', this)" style="--tab-gradient: linear-gradient(90deg, #254EDB, #06B6D4);" class="cat-chip dynamic-tab active text-brand-700 font-black transition shrink-0 cursor-pointer">Semua Topik</button>
               <button onclick="filterByCategory('Aritmetika', this)" style="--tab-gradient: linear-gradient(90deg, #2563EB, #6366F1);" class="cat-chip dynamic-tab text-slate-700 hover:text-blue-700 font-bold transition shrink-0 cursor-pointer">Aritmetika</button>
               <button onclick="filterByCategory('Pecahan', this)" style="--tab-gradient: linear-gradient(90deg, #0D9488, #10B981);" class="cat-chip dynamic-tab text-slate-700 hover:text-teal-700 font-bold transition shrink-0 cursor-pointer">Pecahan & Desimal</button>
@@ -716,7 +716,7 @@
             </div>
 
             <!-- Kanan: Filter Status Pengerjaan -->
-            <div class="flex items-center gap-4 text-xs overflow-x-auto no-scrollbar border-b border-slate-200/90 lg:border-b-0">
+            <div class="flex items-center justify-between sm:justify-start gap-3.5 sm:gap-4 text-xs overflow-x-auto no-scrollbar border-b border-slate-200/90 lg:border-b-0 -mx-3.5 px-3.5 sm:mx-0 sm:px-0">
               <button onclick="filterByStatus('all', this)" style="--tab-gradient: linear-gradient(90deg, #254EDB, #3B66FF);" class="stat-chip dynamic-tab active text-brand-700 font-black transition shrink-0 cursor-pointer">Semua</button>
               <button onclick="filterByStatus('untaken', this)" style="--tab-gradient: linear-gradient(90deg, #475569, #64748B);" class="stat-chip dynamic-tab text-slate-700 hover:text-slate-950 font-bold transition shrink-0 cursor-pointer">Belum Tes</button>
               <button onclick="filterByStatus('remedial', this)" style="--tab-gradient: linear-gradient(90deg, #E11D48, #F97316);" class="stat-chip dynamic-tab text-slate-700 hover:text-rose-700 font-bold transition shrink-0 cursor-pointer">Remedial</button>
@@ -725,7 +725,7 @@
           </div>
 
           <!-- Module Stream Grid (15 Items: Symmetrical Grid Spacing & Uniform Card Heights) -->
-          <div id="moduleGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-4 items-stretch">
+          <div id="moduleGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-2.5 sm:gap-y-4 items-stretch">
             <!-- Rendered dynamically -->
           </div>
 
@@ -750,65 +750,58 @@
       <div class="hidden sm:block fixed -top-32 -left-32 w-96 h-96 bg-gradient-to-br from-blue-200/25 via-cyan-100/20 to-transparent rounded-full blur-3xl pointer-events-none"></div>
       <div class="hidden sm:block fixed -bottom-32 -right-32 w-96 h-96 bg-gradient-to-tl from-indigo-200/20 via-emerald-100/15 to-transparent rounded-full blur-3xl pointer-events-none"></div>
 
-      <!-- Topbar Header (Permanently Fixed at Top, Left & Right Corners on Laptop + Adaptive on Mobile) -->
-      <header class="shrink-0 relative bg-white/95 backdrop-blur-md px-3.5 sm:px-7 lg:px-12 py-2.5 sm:py-3 safe-top z-30 border-b border-slate-200/80">
-        <div class="w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <!-- Topbar Header (Permanently Fixed at Top: 2 Neat Full-Width Rows on HP + Left/Right Corners on Laptop) -->
+      <header class="shrink-0 relative bg-white/95 backdrop-blur-md px-3.5 sm:px-7 lg:px-12 py-2 sm:py-3 safe-top z-30 border-b border-slate-200/80">
+        <div class="w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-3">
           
-          <!-- Far Left Corner: Back Button, Vertical Divider, Title & Student Name -->
-          <div class="flex items-center justify-between sm:justify-start gap-2.5 sm:gap-3.5 min-w-0">
-            <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
-              <button onclick="confirmExitTest()" class="group p-1.5 -ml-1.5 text-slate-700 hover:text-brand-600 active:scale-95 transition-all duration-200 shrink-0 cursor-pointer" title="Kembali ke Katalog Modul">
-                <svg class="w-5 h-5 transition-transform duration-200 group-hover:-translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
-                </svg>
-              </button>
-              <div class="w-[1.5px] h-7 bg-slate-200 shrink-0"></div>
-              <div class="min-w-0">
-                <h1 class="text-xs sm:text-base font-black tracking-tight leading-none text-slate-950">
-                  DIAGNOSTIC <span class="bg-gradient-to-r from-brand-600 to-cyan-600 bg-clip-text text-transparent">TEST</span>
-                </h1>
-                <p id="cbtSubheader" class="text-[10px] sm:text-xs font-bold text-slate-600 uppercase tracking-wide leading-tight mt-1 break-words sm:truncate">
-                  Nama Siswa
-                </p>
-              </div>
-            </div>
-
-            <!-- Mobile Controls (Boxless Font Scaler on Top Right for Phones) -->
-            <div class="flex sm:hidden items-center gap-2 shrink-0 text-[11px]">
-              <button onclick="changeFontSize('sm')" id="fontSizeSmMob" class="px-1 py-0.5 text-slate-400 font-semibold transition-all cursor-pointer">A</button>
-              <button onclick="changeFontSize('md')" id="fontSizeMdMob" class="px-1 py-0.5 text-brand-600 font-black border-b-2 border-brand-600 transition-all cursor-pointer">A+</button>
-              <button onclick="changeFontSize('lg')" id="fontSizeLgMob" class="px-1 py-0.5 text-slate-400 font-semibold transition-all cursor-pointer">A++</button>
+          <!-- Row 1 on HP (Full Width for Untruncated Student Name) / Far Left Corner on Laptop -->
+          <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 w-full sm:w-auto">
+            <button onclick="confirmExitTest()" class="group p-1.5 -ml-1.5 text-slate-700 hover:text-brand-600 active:scale-95 transition-all duration-200 shrink-0 cursor-pointer" title="Kembali ke Katalog Modul">
+              <svg class="w-5 h-5 transition-transform duration-200 group-hover:-translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+              </svg>
+            </button>
+            <div class="w-[1.5px] h-7 bg-slate-200 shrink-0"></div>
+            <div class="min-w-0 flex-1">
+              <h1 class="text-xs sm:text-base font-black tracking-tight leading-none text-slate-950">
+                DIAGNOSTIC <span class="bg-gradient-to-r from-brand-600 to-cyan-600 bg-clip-text text-transparent">TEST</span>
+              </h1>
+              <p id="cbtSubheader" class="text-[10.5px] sm:text-xs font-extrabold text-slate-600 uppercase tracking-wide leading-tight mt-0.5 break-words sm:truncate">
+                Nama Siswa
+              </p>
             </div>
           </div>
 
-          <!-- Far Right Corner: Boxless Font Scaler, Sharp Timer & Natural Panel Soal -->
-          <div class="flex items-center justify-between sm:justify-end gap-4 sm:gap-6 shrink-0 pt-1 sm:pt-0 border-t border-slate-100 sm:border-0">
-            <!-- Desktop Boxless Font Scaler -->
-            <div class="hidden sm:flex items-center gap-2.5 text-xs">
+          <!-- Row 2 on HP (Font Scaler Left + Timer & Panel Right) / Far Right Corner on Laptop -->
+          <div class="flex items-center justify-between sm:justify-end gap-3 sm:gap-6 shrink-0 pt-1.5 sm:pt-0 border-t border-slate-100 sm:border-0 w-full sm:w-auto">
+            <!-- Unified Boxless Font Scaler (Works on both HP & Laptop) -->
+            <div class="flex items-center gap-2 sm:gap-2.5 text-[11px] sm:text-xs">
               <button onclick="changeFontSize('sm')" id="fontSizeSm" class="px-1 py-0.5 text-slate-400 hover:text-slate-900 font-semibold transition-all duration-200 cursor-pointer" title="Ukuran Font Normal">A</button>
               <button onclick="changeFontSize('md')" id="fontSizeMd" class="px-1 py-0.5 text-brand-600 font-black border-b-2 border-brand-600 transition-all duration-200 cursor-pointer" title="Ukuran Font Sedang">A+</button>
               <button onclick="changeFontSize('lg')" id="fontSizeLg" class="px-1 py-0.5 text-slate-400 hover:text-slate-900 font-semibold transition-all duration-200 cursor-pointer" title="Ukuran Font Besar">A++</button>
             </div>
 
-            <!-- Timer (Boxless High-Contrast Typographic Counter) -->
-            <div id="timerContainer" class="px-2 py-0.5 rounded-full flex items-center gap-1.5 transition-all duration-300">
-              <svg class="w-4 h-4 text-brand-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12 6 12 12 16 14"></polyline>
-              </svg>
-              <span id="timerText" class="font-mono text-xs sm:text-sm font-black tracking-wider tabular-nums text-slate-950">15:00</span>
-            </div>
+            <div class="flex items-center gap-3.5 sm:gap-6">
+              <!-- Timer (Boxless High-Contrast Typographic Counter) -->
+              <div id="timerContainer" class="px-1.5 py-0.5 rounded-full flex items-center gap-1.5 transition-all duration-300">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span id="timerText" class="font-mono text-xs sm:text-sm font-black tracking-wider tabular-nums text-slate-950">15:00</span>
+              </div>
 
-            <!-- Panel Soal (Boxless Natural Interactive Trigger) -->
-            <button onclick="togglePaletteModal()" class="group py-1 px-1 text-slate-900 hover:text-brand-600 text-[11px] sm:text-xs font-extrabold flex items-center gap-1.5 transition-all duration-200 active:scale-95 cursor-pointer" title="Buka Panel Soal">
-              <svg class="w-4 h-4 text-brand-600 shrink-0 transition-transform duration-300 group-hover:rotate-90" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-                <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-              </svg>
-              <span class="group-hover:underline">Panel Soal</span>
-            </button>
+              <!-- Panel Soal (Boxless Natural Interactive Trigger) -->
+              <button onclick="togglePaletteModal()" class="group py-0.5 px-1 text-slate-900 hover:text-brand-600 text-[11px] sm:text-xs font-extrabold flex items-center gap-1.5 transition-all duration-200 active:scale-95 cursor-pointer" title="Buka Panel Soal">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 shrink-0 transition-transform duration-300 group-hover:rotate-90" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+                <span class="group-hover:underline">Panel Soal</span>
+              </button>
+            </div>
           </div>
 
         </div>
@@ -819,12 +812,12 @@
         </div>
       </header>
 
-      <!-- Main CBT Question Layout (Expanded Boxless Stage on Laptop + Independent Scroll on Mobile) -->
-      <main id="cbtMainScroll" class="relative z-10 flex-1 max-w-[760px] md:max-w-4xl lg:max-w-5xl xl:max-w-[1080px] w-full mx-auto px-4 pt-3 pb-24 sm:px-8 lg:px-10 sm:py-4 flex flex-col justify-center overflow-y-auto sm:overflow-hidden">
+      <!-- Main CBT Question Layout (Top-Aligned Smooth Scroll on HP + Centered No-Scroll Stage on Laptop) -->
+      <main id="cbtMainScroll" class="relative z-10 flex-1 max-w-[760px] md:max-w-4xl lg:max-w-5xl xl:max-w-[1080px] w-full mx-auto px-3.5 pt-3.5 pb-24 sm:px-8 lg:px-10 sm:py-4 flex flex-col justify-start sm:justify-center overflow-y-auto sm:overflow-hidden">
         
         <!-- Soal Indicator Bar -->
-        <div class="mb-2 sm:mb-3 flex items-center justify-between gap-2 px-1 shrink-0">
-          <div class="inline-flex items-center gap-2 min-w-0 flex-wrap">
+        <div class="mb-2.5 sm:mb-3 flex items-center justify-between gap-2 px-0.5 sm:px-1 shrink-0">
+          <div class="inline-flex items-center gap-1.5 sm:gap-2 min-w-0 flex-wrap">
             <span class="text-xs sm:text-sm font-black text-slate-950 shrink-0" id="questionNumberIndicator">Soal 1/10</span>
             <span class="text-slate-300">•</span>
             <span id="activeModuleBadge" class="text-[11px] sm:text-xs font-black tracking-wide text-brand-600 truncate">MODUL A</span>
@@ -839,7 +832,7 @@
 
         <!-- BOXLESS NATURAL & SHARP QUESTION STAGE -->
         <div class="w-full flex flex-col space-y-3 sm:space-y-4">
-          <div id="questionCardWrapper" class="cbt-question-stage question-stage-enter pl-4 sm:pl-7 pr-1 sm:pr-2 py-1 sm:py-2 flex flex-col">
+          <div id="questionCardWrapper" class="cbt-question-stage question-stage-enter pl-3.5 sm:pl-7 pr-0.5 sm:pr-2 py-1 sm:py-2 flex flex-col">
             
             <!-- Question Topic Header -->
             <div class="pb-2 sm:pb-2.5 mb-2.5 sm:mb-3.5 border-b border-slate-200/80 flex items-center justify-between gap-3">
@@ -847,7 +840,7 @@
                 <span class="text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600 block leading-none">
                   MATERI SOAL
                 </span>
-                <h2 id="questionTopicHeader" class="text-xs sm:text-base lg:text-[17px] font-black text-slate-950 truncate mt-1">Operasi Bilangan Bulat</h2>
+                <h2 id="questionTopicHeader" class="text-[13px] sm:text-base lg:text-[17px] font-black text-slate-950 truncate mt-1">Operasi Bilangan Bulat</h2>
               </div>
               <span id="questionCategoryHeader" class="text-[11px] sm:text-xs font-black text-brand-600 tracking-wide shrink-0">
                 Aritmetika
@@ -856,18 +849,18 @@
 
             <!-- Question Text & Options -->
             <div>
-              <div id="questionTextBox" class="text-slate-950 font-extrabold leading-snug mb-3 sm:mb-4 font-scale-md break-words">
+              <div id="questionTextBox" class="text-slate-950 font-extrabold leading-relaxed sm:leading-snug mb-3 sm:mb-4 font-scale-md break-words overflow-x-auto">
                 <!-- KaTeX question text -->
               </div>
 
               <!-- Multiple Choice Options (Pure Boxless Stream with Sharp Color Accents) -->
-              <div id="optionsContainer" class="space-y-0.5 sm:space-y-1">
+              <div id="optionsContainer" class="space-y-1">
                 <!-- Populated dynamically -->
               </div>
             </div>
 
             <!-- Bottom Meta bar -->
-            <div class="pt-2.5 sm:pt-3 mt-2.5 sm:mt-3 flex items-center justify-between gap-2 text-xs">
+            <div class="pt-3 mt-2.5 sm:mt-3 flex items-center justify-between gap-2 text-xs">
               <div class="text-slate-400 font-mono text-[10px] sm:text-[11px] flex items-center gap-1.5">
                 <span>QN-ID:</span>
                 <span id="qnIdText" class="font-extrabold text-slate-700">QU-A01</span>
@@ -886,28 +879,28 @@
 
           </div>
 
-          <!-- CBT Navigation Action Bar (Boxless Natural Controls on Laptop & Pinned Bar on Mobile) -->
-          <div class="fixed bottom-0 inset-x-0 z-20 bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-3 pt-2 safe-bottom sm:static sm:bg-transparent sm:backdrop-blur-none sm:border-0 sm:p-0 shrink-0">
-            <div class="max-w-[760px] md:max-w-4xl lg:max-w-5xl xl:max-w-[1080px] mx-auto grid grid-cols-3 items-center gap-1.5 sm:flex sm:items-center sm:justify-between sm:pt-1">
-              <button id="btnPrev" onclick="navigateQuestion(-1)" class="group w-full sm:w-auto py-2 px-2.5 sm:py-2 sm:px-3 text-slate-700 hover:text-brand-600 font-extrabold text-[11px] sm:text-xs transition-all duration-200 disabled:opacity-30 disabled:pointer-events-none flex items-center justify-center sm:justify-start gap-1.5 cursor-pointer">
+          <!-- CBT Navigation Action Bar (Boxless Natural Controls on Laptop & Clean Pinned Bar on Mobile) -->
+          <div class="fixed bottom-0 inset-x-0 z-20 bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-3.5 pt-2 safe-bottom sm:static sm:bg-transparent sm:backdrop-blur-none sm:border-0 sm:p-0 shrink-0">
+            <div class="max-w-[760px] md:max-w-4xl lg:max-w-5xl xl:max-w-[1080px] mx-auto grid grid-cols-3 items-center gap-2 sm:flex sm:items-center sm:justify-between sm:pt-1">
+              <button id="btnPrev" onclick="navigateQuestion(-1)" class="group w-full sm:w-auto py-2 px-1 sm:py-2 sm:px-3 text-slate-700 hover:text-brand-600 font-extrabold text-[11px] sm:text-xs transition-all duration-200 disabled:opacity-30 disabled:pointer-events-none flex items-center justify-start gap-1 cursor-pointer">
                 <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:-translate-x-1" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
                 <span>Sebelumnya</span>
                 <span class="text-[10px] text-slate-400 font-mono hidden md:inline">[←]</span>
               </button>
 
-              <button id="btnDoubt" onclick="toggleDoubt()" class="group w-full sm:w-auto py-2 px-2.5 sm:py-2 sm:px-4 text-amber-700 hover:text-amber-800 font-extrabold text-[11px] sm:text-xs transition-all duration-200 flex items-center justify-center gap-1.5 cursor-pointer">
+              <button id="btnDoubt" onclick="toggleDoubt()" class="group w-full sm:w-auto py-2 px-1 sm:py-2 sm:px-4 text-amber-700 hover:text-amber-800 font-extrabold text-[11px] sm:text-xs transition-all duration-200 flex items-center justify-center gap-1.5 cursor-pointer">
                 <span id="doubtCheckbox" class="w-3.5 h-3.5 rounded-full border-2 border-amber-500 flex items-center justify-center text-[9px] text-amber-800 font-black shrink-0"></span>
                 <span>Ragu-ragu</span>
                 <span class="text-[10px] text-amber-600/80 font-mono hidden md:inline">[R]</span>
               </button>
 
               <div class="w-full sm:w-auto flex items-center justify-end">
-                <button id="btnNext" onclick="navigateQuestion(1)" class="group w-full sm:w-auto py-2 px-3 sm:py-2 sm:px-5 rounded-full bg-gradient-to-r from-brand-600 via-indigo-600 to-cyan-600 hover:brightness-110 active:scale-[0.98] text-white font-extrabold text-[11px] sm:text-xs shadow-sm shadow-brand-500/20 transition-all duration-200 flex items-center justify-center gap-1.5 cursor-pointer">
+                <button id="btnNext" onclick="navigateQuestion(1)" class="group w-full sm:w-auto py-2 px-3 sm:py-2 sm:px-5 rounded-full bg-gradient-to-r from-brand-600 via-indigo-600 to-cyan-600 hover:brightness-110 active:scale-[0.98] text-white font-extrabold text-[11px] sm:text-xs shadow-sm shadow-brand-500/20 transition-all duration-200 flex items-center justify-center gap-1 cursor-pointer">
                   <span>Selanjutnya</span>
                   <span class="text-[10px] text-white/75 font-mono hidden md:inline">[→]</span>
                   <svg class="w-3.5 h-3.5 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
                 </button>
-                <button id="btnFinish" onclick="askFinishTest()" class="hidden group w-full sm:w-auto py-2 px-3 sm:py-2 sm:px-5 rounded-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:brightness-110 active:scale-[0.98] text-white font-extrabold text-[11px] sm:text-xs shadow-sm shadow-emerald-500/20 transition-all duration-200 flex items-center justify-center gap-1.5 cursor-pointer">
+                <button id="btnFinish" onclick="askFinishTest()" class="hidden group w-full sm:w-auto py-2 px-3 sm:py-2 sm:px-5 rounded-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:brightness-110 active:scale-[0.98] text-white font-extrabold text-[11px] sm:text-xs shadow-sm shadow-emerald-500/20 transition-all duration-200 flex items-center justify-center gap-1 cursor-pointer">
                   <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
                   <span>Kumpulkan</span>
                 </button>
@@ -3497,7 +3490,7 @@
         }
 
         const card = document.createElement('div');
-        card.className = "module-stream-item animate-fade-up h-full min-h-[118px] pl-4 pr-2 py-3.5 flex flex-col justify-between cursor-pointer group";
+        card.className = "module-stream-item animate-fade-up h-full min-h-[104px] sm:min-h-[118px] pl-3.5 sm:pl-4 pr-1.5 sm:pr-2 py-3 sm:py-3.5 flex flex-col justify-between cursor-pointer group";
         card.style.animationDelay = `${delayMs}ms`;
         card.style.setProperty('--mod-c1', mod.c1);
         card.style.setProperty('--mod-c2', mod.c2);
@@ -3716,14 +3709,14 @@
           animClass = "option-selected-pop";
         }
 
-        btn.className = `cbt-option-stream ${isSelected ? 'is-selected' : ''} ${animClass} w-full text-left px-2 py-2 sm:px-3 sm:py-2.5 flex items-center justify-between gap-3.5 cursor-pointer group`;
+        btn.className = `cbt-option-stream ${isSelected ? 'is-selected' : ''} ${animClass} w-full text-left px-2 py-2.5 sm:px-3 sm:py-2.5 flex items-center justify-between gap-3 cursor-pointer group`;
 
         btn.innerHTML = `
-          <div class="flex items-center gap-3 sm:gap-3.5 min-w-0 flex-1">
+          <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 flex-1">
             <span class="w-6 h-6 rounded-full font-black text-xs sm:text-sm flex items-center justify-center shrink-0 transition-all ${isSelected ? 'bg-brand-600 text-white scale-110' : pal.idleText + ' group-hover:scale-110'}">
               ${opt.key}.
             </span>
-            <div class="text-slate-950 font-bold font-scale-${currentFontSize} leading-snug break-words min-w-0 flex-1">
+            <div class="text-slate-950 font-bold font-scale-${currentFontSize} leading-snug break-words overflow-x-auto min-w-0 flex-1">
               ${opt.text}
             </div>
           </div>
